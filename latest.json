@@ -4,7 +4,7 @@
   "pub_date": "2026-12-03T02:22:52Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://gykim80.github.io/davinci-releases/Davinci.app_aarch64.tar.gz",
+      "url": "https://github.com/gykim80/davinci-releases/releases/download/v3.1.1/Davinci.app_aarch64.tar.gz",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTmFGc0trZVl6b3FMYjVUeStLVGhmM2NVVFNnRElwTzRVUHpiWlE3OGhOMTlKQlpCdGhiQUJXNzVMZmdtTlpPUXhJckMzb3lZcmQ1RENBMXZDZFJEaWFRdWhxc29KMEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjY0MzE1CWZpbGU6RGF2aW5jaS5hcHAudGFyLmd6ClRNV1ZjQlFwdm8xOVMwNWNYY1BpU04zL3Z2djEyL2w3K09YQ3BLUFhXMm1nOUpoc1FiWjNvRkJmLzU1RnVmcHIwOXk4bk0zQ1pLWjVnQnJBSmhESUNnPT0K"
     }
   }
