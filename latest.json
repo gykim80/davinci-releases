@@ -1,11 +1,11 @@
 {
-  "version": "3.1.2",
-  "notes": "Davinci 3.1.2",
-  "pub_date": "2026-12-03T04:26:57Z",
+  "version": "3.1.3",
+  "notes": "Davinci 3.1.3",
+  "pub_date": "2026-12-03T07:42:05Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/gykim80/davinci-releases/releases/download/v3.1.2/Davinci.app_aarch64.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTmFGc0trZVl6b2tQY3lDeDFTd3hZT0M5R2hGZlJxM1UrYnVkQW1sdmk4OHJkRTAxZ2xlYWRnTnVLVWt4d21FVnY2aHJHdzdtNkV0eklRNGFDRVg0WmprMHFVU25KVndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjcxOTU3CWZpbGU6RGF2aW5jaS5hcHAudGFyLmd6CkJhZmJSS1R3VTY1VWJwSG9PU0dpZDlxZm85Y0lVUVd4K0dCNEdaWnFSQWJncll1WmpHN3VsekVIZ0dCZHNoYytRRldWOEk0cE1QRjNSZ2ZLK1VMRUFBPT0K"
+      "url": "https://github.com/gykim80/davinci-releases/releases/download/v3.1.3/Davinci.app_aarch64.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTmFGc0trZVl6b2tjZFZrNUVBMW5Qa3lXRWptU3VkOEZEQS9wU0hkczdna2R2TEFKWmVTWGVXM2xxWGJ0NnZaTHkrYkVMMnp6Q0Zwd2N4dkF4Z01uZ0tUYTZDVHdnRkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgzNjU2CWZpbGU6RGF2aW5jaS5hcHAudGFyLmd6CkR1Q3htbWpQeDJBMVMrcDNiTDhPLzl1NkhTOEZ0RzREQnVoUjE3UmcvMjgrV1czb2FwWmNzZ2g2NCtMWWlrS0gyYXk5N0xTcTF1blErSWlnVlY4TUN3PT0K"
     }
   }
 }
