@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 85,
-  "updatedAt": "2026-12-03",
+  "revision": 86,
+  "updatedAt": "2026-12-04",
   "models": [
     {
       "id": "claude-fable-5-2",
@@ -1478,6 +1478,24 @@
       "defaultForSkills": [],
       "tier": "balanced",
       "sortOrder": 589,
+      "active": true,
+      "deprecatedBy": null
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "cli": "openrouter",
+      "provider": "OpenRouter",
+      "name": "MiniMax M4",
+      "costIn": "$0.800/1M",
+      "costOut": "$3.1/1M",
+      "ctx": "1M",
+      "bestFor": "OpenRouter 신규 모델",
+      "requiresOpenrouter": true,
+      "minCliVersion": null,
+      "aliases": [],
+      "defaultForSkills": [],
+      "tier": "light",
+      "sortOrder": 590,
       "active": true,
       "deprecatedBy": null
     }
