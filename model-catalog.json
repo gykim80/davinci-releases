@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 91,
-  "updatedAt": "2026-12-13",
+  "revision": 92,
+  "updatedAt": "2026-12-14",
   "models": [
     {
       "id": "claude-mythos-5-2",
@@ -1396,8 +1396,8 @@
       "cli": "openrouter",
       "provider": "OpenRouter",
       "name": "DeepSeek V4.1 Flash",
-      "costIn": "$0.15/1M",
-      "costOut": "$0.2/1M",
+      "costIn": "$0.14/1M",
+      "costOut": "$0.42/1M",
       "ctx": "1M",
       "bestFor": "OpenRouter 신규 모델",
       "requiresOpenrouter": true,
