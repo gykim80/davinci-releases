@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 92,
-  "updatedAt": "2026-12-14",
+  "revision": 93,
+  "updatedAt": "2026-12-15",
   "models": [
     {
       "id": "claude-mythos-5-2",
@@ -1126,8 +1126,8 @@
       "cli": "openrouter",
       "provider": "OpenRouter",
       "name": "DeepSeek V4.1 Flash 1017",
-      "costIn": "$0.15/1M",
-      "costOut": "$0.6/1M",
+      "costIn": "$0.026/1M",
+      "costOut": "$0.26/1M",
       "ctx": "1M",
       "bestFor": "OpenRouter 신규 모델",
       "requiresOpenrouter": true,
@@ -1676,6 +1676,24 @@
       "defaultForSkills": [],
       "tier": "flagship",
       "sortOrder": 596,
+      "active": true,
+      "deprecatedBy": null
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "cli": "openrouter",
+      "provider": "OpenRouter",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "costIn": "$0.1/1M",
+      "costOut": "$0.4/1M",
+      "ctx": "1M",
+      "bestFor": "신규 모델 (2026-12-14 출시)",
+      "requiresOpenrouter": true,
+      "minCliVersion": null,
+      "aliases": [],
+      "defaultForSkills": [],
+      "tier": "balanced",
+      "sortOrder": 597,
       "active": true,
       "deprecatedBy": null
     }
