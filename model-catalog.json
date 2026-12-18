@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 95,
-  "updatedAt": "2026-12-17",
+  "revision": 96,
+  "updatedAt": "2026-12-18",
   "models": [
     {
       "id": "claude-mythos-5-2",
@@ -1648,8 +1648,8 @@
       "cli": "openrouter",
       "provider": "OpenRouter",
       "name": "Qwen4 35B A3B",
-      "costIn": "$0.024/1M",
-      "costOut": "$0.144/1M",
+      "costIn": "$0.02/1M",
+      "costOut": "$0.15/1M",
       "ctx": "1M",
       "bestFor": "신규 모델 (2026-12-04 출시)",
       "requiresOpenrouter": true,
@@ -1684,8 +1684,8 @@
       "cli": "openrouter",
       "provider": "OpenRouter",
       "name": "DeepSeek V4.1 Flash 1214",
-      "costIn": "$0.15/1M",
-      "costOut": "$0.6/1M",
+      "costIn": "$0.034/1M",
+      "costOut": "$0.46/1M",
       "ctx": "1M",
       "bestFor": "신규 모델 (2026-12-14 출시)",
       "requiresOpenrouter": true,
@@ -1712,7 +1712,7 @@
       "defaultForSkills": [],
       "tier": "balanced",
       "sortOrder": 598,
-      "active": true,
+      "active": false,
       "deprecatedBy": null
     }
   ]
