@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 102,
+  "revision": 103,
   "updatedAt": "2026-12-26",
   "models": [
     {
@@ -1838,6 +1838,24 @@
       "defaultForSkills": [],
       "tier": "balanced",
       "sortOrder": 601,
+      "active": true,
+      "deprecatedBy": null
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "cli": "openrouter",
+      "provider": "OpenRouter",
+      "name": "Kimi K3.2 Flash",
+      "costIn": "$0.300/1M",
+      "costOut": "$1.2/1M",
+      "ctx": "1M",
+      "bestFor": "OpenRouter 신규 모델",
+      "requiresOpenrouter": true,
+      "minCliVersion": null,
+      "aliases": [],
+      "defaultForSkills": [],
+      "tier": "light",
+      "sortOrder": 602,
       "active": true,
       "deprecatedBy": null
     }
