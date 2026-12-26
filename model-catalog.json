@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 101,
-  "updatedAt": "2026-12-25",
+  "revision": 102,
+  "updatedAt": "2026-12-26",
   "models": [
     {
       "id": "claude-sonnet-5-6",
@@ -1198,8 +1198,8 @@
       "cli": "openrouter",
       "provider": "OpenRouter",
       "name": "DeepSeek V4.1 Flash 1017",
-      "costIn": "$0.098/1M",
-      "costOut": "$0.294/1M",
+      "costIn": "$0.04/1M",
+      "costOut": "$0.3/1M",
       "ctx": "1M",
       "bestFor": "OpenRouter 신규 모델",
       "requiresOpenrouter": true,
