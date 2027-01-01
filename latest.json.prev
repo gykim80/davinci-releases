@@ -1,11 +1,11 @@
 {
-  "version": "4.0.10",
-  "notes": "Davinci 4.0.10",
-  "pub_date": "2027-01-01T22:25:25Z",
+  "version": "4.0.11",
+  "notes": "Davinci 4.0.11",
+  "pub_date": "2027-01-01T22:45:21Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/gykim80/davinci-releases/releases/download/v4.0.10/Davinci.app_aarch64.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTmFGc0trZVl6b256cUV2cjhGY0s1SzQvQmVMbVc1Nmt0SHAxMTNXWHVlY1pVNEZwcG81OG5ZNnlhVEZqU1hzZXk4M0RCTnpYd0hGbzRlcFdvdUx4Y2ZRNUhFQjhoYkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQyMjYxCWZpbGU6RGF2aW5jaS5hcHAudGFyLmd6CkpveTNzZkNEeE5qbDAzRDViTGZ3OTBWV3QvbjJRZHhhbVJnQjVoUnpWbE5yc3VNb2lSQTVxb00xVlNhYitzbUlBa3UzK0xWVnAyc2RJbTRQclN2VEFBPT0K"
+      "url": "https://github.com/gykim80/davinci-releases/releases/download/v4.0.11/Davinci.app_aarch64.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTmFGc0trZVl6b2wxWXZZcEZJODNMaTVBNTVIcDRva3NSOTYzU2MyTkxxMS9aODVzMUZTZ0dIYUpITGhvL3Axd3NOTmhNWkwvN0dtVW9pdng1bktFbXpMK2VCYTRUdHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQzNDQ4CWZpbGU6RGF2aW5jaS5hcHAudGFyLmd6CnZBMEVCU2ZiU1ZaYkNaOG1QTGVlejdMMzV5VFlBY0Z6OHZiOENHMDJvNkp0dlhoSFFnOVhCbDhBbjFVbGFYMDRkK3pEVFJZTXViZk1EbmwxSHhwN0NBPT0K"
     }
   }
 }
