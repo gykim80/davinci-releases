@@ -1,11 +1,11 @@
 {
-  "version": "4.0.14",
-  "notes": "Andrew 4.0.14",
-  "pub_date": "2027-01-01T23:45:16Z",
+  "version": "4.0.15",
+  "notes": "Andrew 4.0.15",
+  "pub_date": "2027-01-02T10:24:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/gykim80/davinci-releases/releases/download/v4.0.14/Andrew.app_aarch64.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTmFGc0trZVl6b29Id0oxSkFOVGphNEVaUnhYYlhMQ3NHeFJFRlEwQzN0Z2dSekxFSjJYcktEUGcxU2tuSllsazRadzhlVVlPMklDTXV6L2ZjNFpoa08zYXhQVHMzVnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQ3MDU4CWZpbGU6QW5kcmV3LmFwcC50YXIuZ3oKVnhRdXhSQ2RvMktneW42a3p2enk3a3pEeFlDamlsSCs1c0xONXd2R05OS1BJL0txazlaVXVDRXc1aUJGUlFXRlpCVWEzTTVJbVN6dng1bWU1Rnl5QlE9PQo="
+      "url": "https://github.com/gykim80/davinci-releases/releases/download/v4.0.15/Andrew.app_aarch64.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTmFGc0trZVl6b3Bmd05oUVlzVE1HdTJJcXhCUWE1akdFdFBKb1ZDM1M5RUw1cDR4YlBNVEVOeG94ZlVCZEdwS2RIb1FjT0VRbTVPcDRMd29pRnc5QThZaFN0ZDYwMFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg1NDA1CWZpbGU6QW5kcmV3LmFwcC50YXIuZ3oKdjdtRWFMTnhwbUlyMytTekhvTm03L1doRFkvRlFpOC9rVDBMbFFuMmQrN3Q0REtuM2xaVnArT2VaSW5heFZvYm5ncERFZjVucmg4OHlaMGptMjFHQlE9PQo="
     }
   }
 }
